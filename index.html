@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Chevrolet Site</title>
+
+  <!-- Optional: Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="nav-left">
+        <a class="brand" href="index.html">
+            <!-- CHEVVY ICON -->
+          <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/portable-nav/chevrolet-bowtie-120.svg" alt="Brand logo" class="brand-logo">
+        </a>
+
+        <nav class="main-nav" id="main-nav">
+          <a href="#inventory">Vehicles</a>
+          <a href="#offers">Offers</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <!-- SIGN IN -->
+        <a class="icon-btn" href="userlogin.html" title="Sign in"> 👤 Sign in</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h1>Together let's Drive</h1>
+        <p class="lead">Explore the latest models, offers, and services — quality vehicles built for you.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#inventory">See Inventory</a>
+          <a class="btn outline" href="#offers">Special Offers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVENTORY / FEATURES -->
+  <main>
+    <section id="inventory" class="container inventory-section">
+      <h2>Featured Vehicles</h2>
+      <div class="grid vehicles-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/electric/2027-bolt/ancillary/2027-ch-bolt-roator-01-v2.png?imwidth=2400" alt="BOLT CHEVVY ELECTRIC ">
+          <div class="card-body">
+            <h3>BOLT ELECTRIC</h3>
+            <p class="price">₦ 9,800,000</p>
+            <p class="desc">A compact SUV with advanced safety and comfort features.</p>
+            <a class="btn" href="vehicles.html">View details</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/index-sub-content/rotator/01-images/25-ch-electric-equinoxev-rotator.jpg?imwidth=2400" alt="EQUINOX">
+          <div class="card-body">
+            <h3>EQUINOX </h3>
+            <p class="price">₦ 12,400,000</p>
+            <p class="desc">Sporty sedan, great fuel economy and cutting-edge tech.</p>
+            <a class="btn" href="vehicles.html">View details</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/index-sub-content/rotator/01-images/26-ch-electric-sev-rotator-v4.png?imwidth=2400" alt="Silverado EV">
+          <div class="card-body">
+            <h3>Silverado EV </h3>
+            <p class="price">₦ 18,200,000</p>
+            <p class="desc">Luxury and power combined, engineered for performance.</p>
+            <a class="btn" href="vehicles.html">View details</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT / WHY CHOOSE US -->
+    <section id="about" class="why container">
+      <h2>Why choose us</h2>
+      <div class="grid three">
+        <div class="feature">
+          <h3>Quality Vehicles</h3>
+          <p>All cars fully inspected and backed by warranty.</p>
+        </div>
+        <div class="feature">
+          <h3>Financing Options</h3>
+          <p>Flexible plans tailored to your budget.</p>
+        </div>
+        <div class="feature">
+          <h3>24/7 Service</h3>
+          <p>Fast maintenance and support whenever you need it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact container">
+      <h2>Contact Us</h2>
+      <form action="#" class="contact-form">
+        <div class="row">
+          <input type="text" name="name" placeholder="Your name" required>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <textarea name="message" rows="6" placeholder="How can we help?" required></textarea>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Send message</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="https://www.chevrolet.com/content/dam/chevrolet/na/us/english/portable-nav/chevrolet-bowtie-120.svg" alt="logo" class="footer-logo">
+        <p>© <span id="year"></span> My Chevrolet Site. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#inventory">Vehicles</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
